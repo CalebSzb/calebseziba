@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caleb Seziba — Developer &amp; App Builder</title>
+  <meta name="description" content="Portfolio of Caleb Seziba: Android apps including Fraxora, a living generative-art and music app, and PolAI, a privacy-policy scanner.">
+  <meta name="theme-color" content="#faf7f2">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Reveal animations only hide content when JS is available -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <!-- Navigation -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top">
+        caleb<span class="brand-accent">seziba</span>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list fs-2"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn btn-ink btn-sm px-3" href="#projects">View work</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <header class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="eyebrow reveal"><i class="bi bi-phone me-2"></i>Developer &middot; Android apps</p>
+            <h1 class="display-3 fw-bold hero-title reveal" data-delay="80">
+              I build apps that are <span class="text-gradient">beautiful</span>, private and fast.
+            </h1>
+            <p class="lead text-muted hero-lead reveal" data-delay="160">
+              Hi, I&rsquo;m Caleb. I design and create Android apps, from living generative art to tools
+              that keep your data in your hands.
+            </p>
+            <div class="d-flex flex-wrap gap-3 mt-4 reveal" data-delay="240">
+              <a href="#projects" class="btn btn-ink btn-lg px-4">See my projects</a>
+              <a href="#contact" class="btn btn-outline-ink btn-lg px-4">Get in touch</a>
+            </div>
+            <ul class="list-inline hero-tags mt-5 mb-0 reveal" data-delay="320">
+              <li class="list-inline-item"><i class="bi bi-stars"></i> Generative art</li>
+              <li class="list-inline-item"><i class="bi bi-shield-check"></i> Privacy tech</li>
+              <li class="list-inline-item"><i class="bi bi-android2"></i> Android</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="hero-visual reveal" data-delay="200">
+              <img src="assets/img/fraxora/screenshotShowingEngine.png" alt="Fraxora app showing a live generative visual"
+                   class="hero-shot hero-shot-back" loading="eager">
+              <img src="assets/img/fraxora/screenshotShowingEngine2.png" alt="Fraxora app showing a golden fractal ring"
+                   class="hero-shot hero-shot-front" loading="eager">
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work</p>
+          <h2 class="fw-bold">Projects</h2>
+          <p class="text-muted"></p>
+        </div>
+
+        <!-- Fraxora -->
+        <article class="project-card reveal" id="fraxora">
+          <div class="row g-4 g-lg-5 align-items-center">
+            <div class="col-lg-5">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="assets/img/fraxora/icon.png" alt="Fraxora icon" class="app-icon" width="64" height="64">
+                <div>
+                  <h3 class="h2 fw-bold mb-0">Fraxora</h3>
+                  <span class="text-muted">Living colour for Android</span>
+                </div>
+              </div>
+              <p>
+                A living canvas of mathematical art that moves alongside your own music.
+                Fraxora renders fractals, chaotic attractors and procedural shaders in real time
+                on your device&rsquo;s GPU &mdash; nothing is pre-recorded.
+              </p>
+              <ul class="feature-list">
+                <li><i class="bi bi-check2-circle"></i> Real-time procedural shaders (Skia &amp; GLSL)</li>
+                <li><i class="bi bi-check2-circle"></i> Julia sets, Newton basins, Lorenz attractors and more</li>
+                <li><i class="bi bi-check2-circle"></i> Built-in local music player and playlists</li>
+                <li><i class="bi bi-check2-circle"></i> 100% on-device: no account, no cloud tracking</li>
+                <li><i class="bi bi-check2-circle"></i> MP4 video export of your visual sessions</li>
+              </ul>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="badge tag">Android</span>
+                <span class="badge tag">GLSL shaders</span>
+                <span class="badge tag">Offline-first</span>
+                <span class="badge tag">Generative art</span>
+              </div>
+              <a href="https://fraxora.pages.dev" class="btn btn-ink btn-lg px-4" target="_blank" rel="noopener noreferrer">
+                Visit Fraxora website <i class="bi bi-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="row g-3 gallery">
+                <div class="col-4">
+                  <img src="assets/img/fraxora/screenshotShowingEngine.png" alt="Fraxora fullscreen generative engine"
+                       class="shot" loading="lazy">
+                </div>
+                <div class="col-4 pt-4">
+                  <img src="assets/img/fraxora/screenshotShowingEngineMusic.png" alt="Fraxora in-app music player controls"
+                       class="shot" loading="lazy">
+                </div>
+                <div class="col-4">
+                  <img src="assets/img/fraxora/screenshotShowingMusicLibrary.png" alt="Fraxora local music library"
+                       class="shot" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PolAI -->
+        <article class="project-card reveal" id="polai">
+          <div class="row g-4 g-lg-5 align-items-center flex-lg-row-reverse">
+            <div class="col-lg-5">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <img src="assets/img/polai/icon.png" alt="PolAI app icon" class="app-icon" width="64" height="64">
+                <div>
+                  <h3 class="h2 fw-bold mb-0">PolAI</h3>
+                  <span class="text-muted">Privacy policies, read for you</span>
+                </div>
+              </div>
+              <p>
+                Nobody reads privacy policies. PolAI does. Search for an app, and PolAI scans its
+                privacy policy and flags anything that breaks the rules <em>you</em> set &mdash;
+                so you know what you&rsquo;re agreeing to before you tap &ldquo;accept&rdquo;.
+              </p>
+              <ul class="feature-list">
+                <li><i class="bi bi-check2-circle"></i> Scans an app&rsquo;s privacy policy from just its name</li>
+                <li><i class="bi bi-check2-circle"></i> Flags clauses that violate your own custom settings</li>
+                <li><i class="bi bi-check2-circle"></i> Clear, plain-language warnings instead of legalese</li>
+              </ul>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <span class="badge tag">Android</span>
+                <span class="badge tag">AI analysis</span>
+                <span class="badge tag">Privacy</span>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <a href="downloads/PolAI.apk" download class="btn btn-ink btn-lg px-4" id="polaiDownload">
+                  <i class="bi bi-download me-2"></i>Download APK
+                </a>
+                <button type="button" class="btn btn-link link-ink p-0" data-bs-toggle="modal" data-bs-target="#installModal">
+                  How to install
+                </button>
+              </div>
+              <p class="small text-muted mt-3 mb-0">
+                Android APK &middot; 111&nbsp;MB &middot; direct install file
+              </p>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="row g-3 gallery" aria-label="PolAI app screenshots">
+                <div class="col-4">
+                  <img src="assets/img/polai/scan-result.png" alt="PolAI scan result showing privacy risk score and flagged clauses"
+                       class="shot" loading="lazy">
+                </div>
+                <div class="col-4 pt-4">
+                  <img src="assets/img/polai/scan-safe.png" alt="PolAI scan result showing a protected app and policy findings"
+                       class="shot" loading="lazy">
+                </div>
+                <div class="col-4">
+                  <img src="assets/img/polai/settings.png" alt="PolAI privacy boundary settings and scan history"
+                       class="shot" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5 reveal">
+            <p class="eyebrow">About</p>
+            <h2 class="fw-bold">Software with care built in.</h2>
+          </div>
+          <div class="col-lg-7 reveal" data-delay="100">
+            <p class="lead">
+              I'm Caleb Seziba, a Computer Information Systems student and independent software developer.
+            </p>
+            <p class="text-muted">
+              I enjoy building applications, experimenting with new technologies, and turning ideas into practical solutions.
+            </p>
+            <div class="row g-3 mt-2">
+              <div class="col-sm-4">
+                <div class="principle">
+                  <i class="bi bi-lock"></i>
+                  <h3 class="h6 fw-bold">Private by design</h3>
+                  <p class="small text-muted mb-0">Your data stays yours.</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="principle">
+                  <i class="bi bi-brush"></i>
+                  <h3 class="h6 fw-bold">Crafted details</h3>
+                  <p class="small text-muted mb-0">Interfaces that feel considered.</p>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="principle">
+                  <i class="bi bi-rocket-takeoff"></i>
+                  <h3 class="h6 fw-bold">Shipped, not shelved</h3>
+                  <p class="small text-muted mb-0">Real apps you can download.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card text-center reveal">
+          <p class="eyebrow justify-content-center">Contact</p>
+          <h2 class="fw-bold">Let&rsquo;s build something good.</h2>
+          <p class="text-muted mx-auto contact-lead">
+            Interested in working together, or want to try the apps? Here&rsquo;s where to find me.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+            <a href="https://github.com/CalebSzb" class="btn btn-ink btn-lg px-4" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-github me-2"></i>GitHub
+            </a>
+            <a href="https://fraxora.pages.dev" class="btn btn-outline-ink btn-lg px-4" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-globe2 me-2"></i>Fraxora website
+            </a>
+            <a href="mailto:sezibatec@gmail.com" class="btn btn-outline-ink btn-lg px-4">
+              <i class="bi bi-envelope me-2"></i>sezibatec@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <span>&copy; <span id="year">2026</span> Caleb Seziba. All rights reserved.</span>
+      <a href="#top" class="link-ink small">Back to top <i class="bi bi-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <!-- Install help modal -->
+  <div class="modal fade" id="installModal" tabindex="-1" aria-labelledby="installModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-0 pb-0">
+          <h2 class="modal-title h5 fw-bold" id="installModalLabel">Installing PolAI</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <ol class="install-steps">
+            <li><strong>Download</strong> the APK to your Android phone.</li>
+            <li><strong>Allow the install</strong> if Android asks you to let your browser or file manager install apps.</li>
+            <li><strong>Open the file</strong> and follow Android&rsquo;s prompts to finish installing.</li>
+          </ol>
+          <p class="small text-muted mb-0">The APK is a direct install file and isn&rsquo;t distributed through an app store.</p>
+        </div>
+        <div class="modal-footer border-0 pt-0">
+          <a href="downloads/PolAI.apk" download class="btn btn-ink"><i class="bi bi-download me-2"></i>Download APK</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#top" class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
